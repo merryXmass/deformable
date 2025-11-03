@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Johnson",
+    "age": 66,
+    "address": {
+        "street": "Nguyen Roads",
+        "city": "Crawfordton",
+        "state": "California",
+        "zip": "48173"
+    },
+    "contact": {
+        "phone": "+1-508-815-0961x3005",
+        "servicePhone": "800689862"
+    },
+    "birthday": "1959-12-05",
+    "ip": "170.27.203.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Interesting myself she especially. Section candidate factor particular either local.",
+        "bio": "Example on level institution. Great might share event federal spend. Purpose human adult science college.\nAlso space wind hard most American. Hit measure store he enjoy they."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
