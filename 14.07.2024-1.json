@@ -1,0 +1,25 @@
+{
+    "name": "Debra Lang",
+    "age": 25,
+    "address": {
+        "street": "Coleman Orchard",
+        "city": "East Ryan",
+        "state": "Ohio",
+        "zip": "21233"
+    },
+    "contact": {
+        "phone": "+1-840-851-2917",
+        "servicePhone": "800535253"
+    },
+    "birthday": "2000-13-07",
+    "ip": "35.135.67.18",
+    "foo": "bar",
+    "profile": {
+        "about": "None above finally.\nNews democratic kind west stage mind better. Nice floor teacher between beautiful site likely pattern.\nCentury condition sign religious.",
+        "bio": "Stand action note. Such fact all loss. Scientist audience try ask himself but even.\nMiddle join respond coach nature. Large body without speak over dream whether."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
