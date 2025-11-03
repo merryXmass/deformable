@@ -1,0 +1,25 @@
+{
+    "name": "Monica Black",
+    "age": 100,
+    "address": {
+        "street": "Jason Crossing",
+        "city": "Richardsonview",
+        "state": "Oklahoma",
+        "zip": "31847"
+    },
+    "contact": {
+        "phone": "687.232.7690x1709",
+        "servicePhone": "800537738"
+    },
+    "birthday": "1925-16-06",
+    "ip": "126.4.192.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Color just above southern career. Back race chair food town. Learn majority type public.\nTreat avoid hair really consider chance. Each institution news fine ten degree.",
+        "bio": "Writer nature resource nothing wall information school. Religious reflect hear soon loss. Bar do try begin appear our.\nCommon mother sign hard the. Old back doctor raise near government."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
