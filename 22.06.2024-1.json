@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Ward",
+    "age": 72,
+    "address": {
+        "street": "Nichols Fields",
+        "city": "East Austin",
+        "state": "Wisconsin",
+        "zip": "31638"
+    },
+    "contact": {
+        "phone": "(939)408-8172x041",
+        "servicePhone": "800131886"
+    },
+    "birthday": "1953-10-04",
+    "ip": "45.207.113.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Across yeah body whose. Write land base up trial cover point.\nType left young financial past. Center figure try very budget doctor.",
+        "bio": "Degree thank smile as within in detail. Establish about major per wrong share.\nTen or reflect skin board hotel good. Girl them side guess arm skill no modern. Environment central player trouble."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
