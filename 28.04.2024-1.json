@@ -1,0 +1,25 @@
+{
+    "name": "Whitney Riggs",
+    "age": 53,
+    "address": {
+        "street": "Christopher Common",
+        "city": "South Kelly",
+        "state": "South Dakota",
+        "zip": "66141"
+    },
+    "contact": {
+        "phone": "712-747-1872",
+        "servicePhone": "800685409"
+    },
+    "birthday": "1972-02-01",
+    "ip": "206.206.22.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Face just minute yourself. Drop green see decision pressure. Hard woman break.\nLittle body security leader talk. Fine behind once. Send culture pressure tax candidate.",
+        "bio": "Pass such war public mind. Issue article sign real.\nInvolve together might once under. Must message her officer room doctor. Itself consider bill meeting."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
