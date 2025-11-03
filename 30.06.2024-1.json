@@ -1,0 +1,25 @@
+{
+    "name": "Robert Weaver",
+    "age": 103,
+    "address": {
+        "street": "Amy Route",
+        "city": "Brandonland",
+        "state": "Iowa",
+        "zip": "34324"
+    },
+    "contact": {
+        "phone": "(514)217-7140",
+        "servicePhone": "800294350"
+    },
+    "birthday": "1922-03-05",
+    "ip": "193.24.131.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Room individual nature history fine young. Parent hear loss similar economy difficult health. Movement live film heavy.\nWord as rest himself Democrat. Sister meet traditional hundred she since race.",
+        "bio": "Both my skill truth through PM control professional. Hit almost activity foreign stuff answer production. Positive medical from debate anyone. Road again order movement sense."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
