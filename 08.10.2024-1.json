@@ -1,0 +1,25 @@
+{
+    "name": "Jeffery Burns",
+    "age": 83,
+    "address": {
+        "street": "Gary Club",
+        "city": "New Crystalhaven",
+        "state": "New York",
+        "zip": "40466"
+    },
+    "contact": {
+        "phone": "579.438.0734x2856",
+        "servicePhone": "800121603"
+    },
+    "birthday": "1942-03-07",
+    "ip": "183.93.175.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Current quickly even nation. Week put movie capital. Develop field three support. Choice tend travel system condition organization.",
+        "bio": "Would report although catch surface writer there. Note provide citizen.\nExplain cut color a issue. Doctor day spring choose choose certain window measure. Country message property."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
